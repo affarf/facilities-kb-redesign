@@ -1,5 +1,12 @@
 document.addEventListener("DOMContentLoaded", function () {
 
+        const siteBase =
+        /^\/facilitiesdemo\/internal(?:\/|$)/i.test(
+            window.location.pathname
+        )
+        ? "/facilitiesdemo/internal/"
+        : "/facilitiesdemo/";
+        
     /* =========================================
        DOCUMENT NAVIGATION — MOBILE ONLY
        ========================================= */
@@ -277,31 +284,32 @@ document.addEventListener("click", function (event) {
 
 
 /* =========================================
-   FACILITIES KB — DEMO SITE DETECTION
+   FACILITIES KB — SITE DETECTION
    ========================================= */
 
 (function () {
     "use strict";
 
-    const isPublicPrototype =
+    const isInternal =
         /^\/facilitiesdemo\/internal(?:\/|$)/i.test(
             window.location.pathname
         );
 
-    // Apply the class used by the shared homepage CSS.
-    if (isPublicPrototype) {
-        document.documentElement.classList.add(
-            "kb-public-prototype"
-        );
-    }
+    const siteBase = isInternal
+        ? "/facilitiesdemo/internal/"
+        : "/facilitiesdemo/";
 
-    // Update shared links after the homepage loads.
+    // External site displays public resources.
+    document.documentElement.classList.toggle(
+        "kb-public-prototype",
+        !isInternal
+    );
+
+    // Keep homepage resource links within the current site.
     function updateResourceLinks() {
 
-        if (!isPublicPrototype) return;
-
         const links = document.querySelectorAll(
-            ".kb-button-grid a.kb-public-resource[href]"
+            ".kb-button-grid a.kb-custom-btn[href]"
         );
 
         links.forEach(function (link) {
@@ -315,19 +323,15 @@ document.addEventListener("click", function (event) {
                 return;
             }
 
-            // Convert shared Safety link to the public prototype.
-            if (
-                url.pathname.startsWith("/facilitiesdemo/") &&
-                !url.pathname.startsWith("/facilitiesdemo/internal/")
-            ) {
-                url.pathname = url.pathname.replace(
-                    "/facilitiesdemo/",
-                    "/facilitiesdemo/internal/"
-                );
+            const match = url.pathname.match(
+                /^\/facilitiesdemo\/(?:internal\/)?(\d+)\/?$/
+            );
 
-                link.href =
-                    url.pathname + url.search + url.hash;
-            }
+            if (!match) return;
+
+            link.href =
+                siteBase + match[1] + url.search + url.hash;
+
         });
     }
 
@@ -341,4 +345,3 @@ document.addEventListener("click", function (event) {
     }
 
 })();
-
