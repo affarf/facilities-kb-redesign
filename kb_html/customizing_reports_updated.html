@@ -1,0 +1,193 @@
+<style>
+  /* Customizing Reports in CSI — Facilities KB guide */
+  .csi-guide{max-width:900px;margin:20px 0;color:inherit;line-height:1.6}
+  .csi-scope{background:#fdf2f2;border-left:5px solid #c5050c;padding:16px 18px;margin-bottom:20px;border-radius:0 5px 5px 0}
+  .csi-scope p{margin:0}
+  .csi-quick-links{background:#f7f7f7;border:1px solid #e0e0e0;padding:18px;margin-bottom:24px;border-radius:5px}
+  .csi-quick-title{font-size:18px;font-weight:700;margin-bottom:6px}
+  .csi-button{display:inline-block;padding:10px 16px;background:#c5050c;color:#fff!important;text-decoration:none!important;font-weight:700;border-radius:4px}
+  .csi-button:hover,.csi-button:focus{background:#9b0000;color:#fff!important}
+  .csi-accordion{margin-bottom:12px;border:1px solid #ddd;border-left:5px solid #c5050c;border-radius:5px;background:#fff;overflow:hidden}
+  .csi-accordion summary{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:16px 18px;cursor:pointer;font-size:18px;font-weight:700;color:#222;background:#f9f9f9;list-style:none}
+  .csi-accordion summary:hover,.csi-accordion summary:focus{background:#f1f1f1}
+  .csi-accordion summary::-webkit-details-marker{display:none}
+  .csi-accordion summary::after{content:'+';flex-shrink:0;color:#c5050c;font-size:25px;font-weight:700;line-height:1}
+  .csi-accordion[open] summary::after{content:'−'}
+  .csi-accordion[open] summary{background:#f7f7f7;border-bottom:2px solid #c5050c}
+  .csi-content{padding:18px 20px}
+  .csi-content p{margin:0 0 14px}
+  .csi-content h3{margin:20px 0 8px;font-size:18px}
+  .csi-content ul,.csi-content ol{padding-left:24px;margin:8px 0 16px}
+  .csi-content li{margin-bottom:8px}
+  .csi-content img{max-width:100%;height:auto;vertical-align:middle;margin:8px 10px 8px 0;border:1px solid #ddd;border-radius:4px;box-sizing:border-box}
+  .csi-content a{overflow-wrap:anywhere}
+  .csi-button:focus-visible,.csi-accordion summary:focus-visible{outline:3px solid #0479a8;outline-offset:2px}
+  @media(max-width:650px){.csi-guide{margin:12px 0;font-size:17px;line-height:1.65}.csi-scope,.csi-quick-links{padding:16px}.csi-button{display:block;text-align:center;padding:13px 15px}.csi-accordion summary{padding:17px 16px}.csi-content{padding:18px 16px;font-size:17px}.csi-content img{display:block;margin:10px auto}.csi-content ul,.csi-content ol{padding-left:22px}}
+  .csi-guide .csi-report-intro{background:#f7f7f7;border:1px solid #e0e0e0;border-left:5px solid #c5050c;border-radius:5px;padding:18px 20px;margin:0 0 24px}
+  .csi-guide .csi-report-intro h2{font-size:18px;margin:0 0 12px}
+  .csi-guide .csi-report-intro p{margin:0 0 14px}
+  .csi-guide .csi-report-intro ul{padding-left:24px;margin:8px 0}
+  .csi-guide .csi-report-intro li{margin-bottom:8px}
+  .csi-guide .csi-image{margin:24px auto;max-width:700px;text-align:center;min-width:0}
+  .csi-guide .csi-image img{display:inline-block;max-width:100%;height:auto;vertical-align:middle;border:1px solid #d0d0d0;border-radius:6px;padding:8px;background:#fff;box-sizing:border-box;margin:0}
+  .csi-guide .csi-image figcaption{margin:10px auto 0;font-size:14px;font-style:italic;color:#666;line-height:1.5;text-align:center}
+  .csi-guide .csi-image-group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start;margin:24px 0}
+  .csi-guide .csi-image-group .csi-image{margin:0}
+  @media(max-width:650px){.csi-guide .csi-report-intro{padding:16px}.csi-guide .csi-image-group{grid-template-columns:1fr}.csi-guide .csi-image img{padding:5px}}
+</style>
+<div class="csi-guide">
+  <div class="csi-scope">
+    <p><strong>Overview:</strong> CSI reports let you view and export facility and room information. Customize reports using columns, sorts, and filters.</p>
+  </div>
+  <div class="csi-quick-links">
+    <div class="csi-quick-title">CSI Lesson Links</div>
+    <p>Return to the main CSI lesson list.</p>
+    <a class="csi-button" href="https://kb.wisc.edu/facilitiesdemo/165538">Back to CSI Lesson List</a>
+  </div>
+  <div class="csi-report-intro">
+    <h2>Report Display Options</h2>
+  <p>Reports are a great way to view and export a lot of information at one time. CSI offers standard reports that include commonly requested data fields for facilities and rooms. Users can customize these standard report formats by turning certain columns (i.e., data fields) on and off, sorting to determine the order in which rows (i.e., data records) are shown, and filtering to determine which rows are included.</p>
+  <ul>
+    <li>The bars on the left-hand column of a report allow users to adjust what the report shows and how it shows it</li>
+    <li>There are three ways to make changes to the report display <ul>
+        <li>Columns</li>
+        <li>Sorts</li>
+        <li>Filters</li>
+      </ul>
+    </li>
+    <li>Click on the arrow icon left of the appropriate section to open list <ul>
+        <li>Click again to collapse that option list</li>
+      </ul>
+    </li>
+  </ul>
+  </div>
+  <figure class="csi-image"><img alt="CSI report interface screenshot" loading="lazy" src="/images/group262/165549/b64_20251125022847-0.png"><figcaption>Figure 1. Report display options</figcaption></figure>
+  <details class="csi-accordion" id="columns">
+    <summary>Columns</summary>
+    <div class="csi-content">
+      <p>The Columns section allows you to choose which fields you wish to see on your report.</p>
+      <ul>
+        <li>This lists all available fields within a report</li>
+        <li>Checking boxes displays associated fields in the report</li>
+        <li>Unchecking boxes will remove the fields from the report <ul>
+            <li>Rechecking boxes shows fields again</li>
+          </ul>
+        </li>
+      </ul>
+      <figure class="csi-image"><img alt="CSI report interface screenshot" loading="lazy" src="/images/group262/165549/b64_20251125022847-1.png"><figcaption>Figure 2. Selecting report columns</figcaption></figure>
+    </div>
+  </details>
+  <details class="csi-accordion" id="sorts">
+    <summary>Sorts</summary>
+    <div class="csi-content">
+      <p>The Sorts section can be used to improve clustering information on a report</p>
+      <ul>
+        <li>Sorts are only available for some fields within a report</li>
+        <li>Selecting the ‘Up’ arrow will sort that field in an ascending order</li>
+        <li>Selecting ‘Down’ arrow will sort that field in a descending order</li>
+        <li>More enhancements will be made to this feature in the future</li>
+      </ul>
+      <figure class="csi-image"><img alt="CSI report interface screenshot" loading="lazy" src="/images/group262/165549/b64_20251125022847-2.png"><figcaption>Figure 3. Report sorting controls</figcaption></figure>
+    </div>
+  </details>
+  <details class="csi-accordion" id="filters">
+    <summary>Filters</summary>
+    <div class="csi-content">
+      <p>The Filters section can be used to make several adjustments to the report display</p>
+      <h3>Adding Report Filters</h3>
+      <ul>
+        <li>Most fields on the report have a corresponding filter</li>
+        <li>There are different types of filters for different fields in a report <ul>
+            <li><strong>Check box</strong> to select field result(s) <ul>
+                <li>Multiple boxes can be checked manually</li>
+                <li>All boxes must be unchecked manually to remove</li>
+              </ul>
+            </li>
+            <li><strong>Slider bar</strong> to select field results within a numeric range <ul>
+                <li>Good examples are square footage or date fields</li>
+              </ul>
+            </li>
+            <li><strong>List dropdowns</strong> may be used for fields with a limited list of data options <ul>
+                <li>A good example are “Yes” or “No” fields</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <div class="csi-image-group">
+<figure class="csi-image"><img alt="CSI report interface screenshot" loading="lazy" src="/images/group262/165549/b64_20251125022847-3.png"><figcaption>Figure 4. Report filter example 1</figcaption></figure>
+<figure class="csi-image"><img alt="CSI report interface screenshot" loading="lazy" src="/images/group262/165549/b64_20251125022847-4.png"><figcaption>Figure 5. Report filter example 2</figcaption></figure>
+<figure class="csi-image"><img alt="CSI report interface screenshot" loading="lazy" src="/images/group262/165549/b64_20251125022847-5.png"><figcaption>Figure 6. Report filter example 3</figcaption></figure>
+</div>
+      <h3>Removing Report Filters</h3>
+      <ul>
+        <li><strong>Deselecting </strong>any unique element will remove that single element</li>
+        <li><strong>Refreshing your web browser</strong> will restore the report to the original display</li>
+        <li><strong>Clicking the black X left of the Export bar and select desired option</strong>
+          <ul>
+            <li><em>Clear All</em><strong> – clears all filters, sorts, and column selections</strong></li>
+            <li><em>Clear Styling Changes</em><strong> – Currently not used</strong></li>
+            <li><em>Clear Column Changes</em><strong> – Adds all columns back to report display</strong></li>
+          </ul>
+        </li>
+      </ul>
+      <figure class="csi-image"><img alt="CSI report interface screenshot" loading="lazy" src="/images/group262/165549/b64_20251125022847-6.png"><figcaption>Figure 7. Clearing report changes</figcaption></figure>
+      <ul>
+        <li><strong>The red X</strong> in the upper right corner of any field filter <ul>
+            <li>This will remove any filters applied in the field</li>
+            <li>It will also remove the field from the filter list</li>
+            <li>Click on the + icon right of the “Filters” block to add a removed field back to the available filters <ul>
+                <li>Select the field to readd from any available options</li>
+                <li>The selected field will reappear at the bottom of the Filter field options</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <figure class="csi-image"><img alt="CSI report interface screenshot" loading="lazy" src="/images/group262/165549/b64_20251125022847-7.png"><figcaption>Figure 8. Removing and restoring filter fields</figcaption></figure>
+    </div>
+  </details>
+  <details class="csi-accordion" id="navigating-reports">
+    <summary>Navigating Reports</summary>
+    <div class="csi-content">
+      <p>Report results are presented on pages with a fixed number of results. Reports can have many results.</p>
+      <p>There are two simple ways to navigate in a report</p>
+      <ul>
+        <li>By page <ul>
+            <li>Use the arrows in the upper right corner to move forward or backward</li>
+            <li>Use the double arrows to move to the first or last page</li>
+            <li>Type a page number into the text box</li>
+          </ul>
+        </li>
+        <li>By Find box <ul>
+            <li>Type desired text in Find box</li>
+            <li>Use arrows to move up or down the entire report</li>
+          </ul>
+        </li>
+      </ul>
+      <figure class="csi-image"><img alt="CSI report interface screenshot" loading="lazy" src="/images/group262/165549/b64_20251125022847-8.png"><figcaption>Figure 9. Navigating report results</figcaption></figure>
+    </div>
+  </details>
+  <details class="csi-accordion" id="exporting-reports">
+    <summary>Exporting Reports</summary>
+    <div class="csi-content">
+      <p>Reports are a good choice to export large amounts of data to work off-line.</p>
+      <p>Click the dropdown next to the “Export” box in the upper left corner of a report and select the appropriate export.</p>
+      <figure class="csi-image"><img alt="CSI report interface screenshot" loading="lazy" src="/images/group262/165549/b64_20251125022847-9.png"><figcaption>Figure 10. Report export options</figcaption></figure>
+      <p>There are four different Exporting options</p>
+      <ul>
+        <li><strong>Excel</strong> – Use the power of Excel to analyze the desired data <ul>
+            <li>Export retains web report formatting</li>
+          </ul>
+        </li>
+        <li><strong>PDF</strong> – Use a PDF report online that can be downloaded</li>
+        <li><strong>RTF</strong> – Use an RTF file to create an interactive Word document</li>
+        <li><strong>CSV</strong> – Use a CSV file to transfer data <ul>
+            <li>Converts to a data friendly Excel file without formatting</li>
+            <li>Take care to retain leading zeros when converting to Excel</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </details>
+</div>
