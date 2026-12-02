@@ -1,0 +1,176 @@
+<style>
+  /* Finding a Room — same visual system as FP&M LOTO guide */
+  .csi-guide{max-width:900px;margin:20px 0;color:inherit;line-height:1.6}
+  .csi-scope{background:#fdf2f2;border-left:5px solid #c5050c;padding:16px 18px;margin-bottom:20px;border-radius:0 5px 5px 0}
+  .csi-scope p{margin:0}
+  .csi-quick-links{background:#f7f7f7;border:1px solid #e0e0e0;padding:18px;margin-bottom:24px;border-radius:5px}
+  .csi-quick-title{font-size:18px;font-weight:700;margin-bottom:6px}
+  .csi-quick-links p{margin:0 0 14px}
+  .csi-button-group{display:flex;flex-wrap:wrap;gap:10px}
+  .csi-button{display:inline-block;padding:10px 16px;background:#c5050c;color:#fff!important;text-decoration:none!important;font-weight:700;border-radius:4px;line-height:1.4}
+  .csi-button:hover,.csi-button:focus{background:#9b0000;color:#fff!important}
+  .csi-button-secondary{background:#444}.csi-button-secondary:hover,.csi-button-secondary:focus{background:#222}
+  .csi-accordion{margin-bottom:12px;border:1px solid #ddd;border-left:5px solid #c5050c;border-radius:5px;background:#fff;overflow:hidden}
+  .csi-accordion summary{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:16px 18px;cursor:pointer;font-size:18px;font-weight:700;color:#222;background:#f9f9f9;list-style:none}
+  .csi-accordion summary:hover,.csi-accordion summary:focus{background:#f1f1f1}
+  .csi-accordion summary::-webkit-details-marker{display:none}
+  .csi-accordion summary::after{content:'+';flex-shrink:0;color:#c5050c;font-size:25px;font-weight:700;line-height:1}
+  .csi-accordion[open] summary::after{content:'−'}
+  .csi-accordion[open] summary{background:#f7f7f7;border-bottom:2px solid #c5050c}
+  .csi-content{padding:18px 20px}
+  .csi-content p{margin:0 0 14px}
+  .csi-content h3{margin:20px 0 8px;font-size:18px}.csi-content h3:first-child{margin-top:0}
+  .csi-content ul,.csi-content ol{padding-left:24px;margin:8px 0 16px}.csi-content li{margin-bottom:8px}
+  .csi-content img{max-width:100%;width:auto;height:auto;vertical-align:middle;margin:8px 10px 8px 0;border:1px solid #ddd;border-radius:4px;box-sizing:border-box}
+  .csi-content a{overflow-wrap:anywhere}
+  .csi-step{border-left:4px solid #c5050c;background:#f7f7f7;padding:14px 16px;margin-bottom:14px;border-radius:0 5px 5px 0}
+  .csi-step-title{font-size:17px;font-weight:700;margin-bottom:8px}
+  
+  .csi-button:focus-visible,.csi-accordion summary:focus-visible{outline:3px solid #0479a8;outline-offset:2px}
+  @media(max-width:650px){.csi-guide{margin:12px 0;font-size:17px;line-height:1.65}.csi-scope,.csi-quick-links{padding:16px}.csi-button-group{display:block}.csi-button{display:block;width:100%;box-sizing:border-box;text-align:center;padding:13px 15px;margin-bottom:10px;font-size:16px}.csi-accordion summary{padding:17px 16px;font-size:18px}.csi-content{padding:18px 16px;font-size:17px}.csi-content img{display:block;margin:10px auto;max-width:100%}.csi-content ul,.csi-content ol{padding-left:22px}}
+  .csi-guide .csi-image{margin:24px auto;max-width:700px;text-align:center;min-width:0}
+  .csi-guide .csi-image img{display:inline-block;max-width:100%;height:auto;margin:0;padding:8px;border:1px solid #d0d0d0;border-radius:6px;background:#fff;box-sizing:border-box}
+  .csi-guide .csi-image figcaption{margin:10px auto 0;max-width:650px;font-size:14px;font-style:italic;font-weight:normal;color:#666;text-align:center;line-height:1.5}
+  .csi-guide .csi-image-group{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start;margin:24px 0}
+  .csi-guide .csi-image-group .csi-image{margin:0}
+  @media(max-width:650px){.csi-guide .csi-image img{padding:5px}.csi-guide .csi-image-group{grid-template-columns:1fr}}
+</style>
+<div class="csi-guide" id="csi-top">
+  <div class="csi-scope">
+    <p><strong> Overview: </strong> There are three common ways to find room information in CSI: filtered views, floor plans, and reports.</p>
+  </div>
+  <div class="csi-quick-links">
+    <div class="csi-quick-title">CSI Lesson Links</div>
+    <p>Return to the lesson list or review related CSI instructions.</p>
+    <div class="csi-button-group"><a class="csi-button" href="https://kb.wisc.edu/facilitiesdemo/165538"> Back to CSI Lesson List </a> <a class="csi-button csi-button-secondary" href="https://kb.wisc.edu/facilitiesdemo/165540"> Refining Views </a></div>
+  </div>
+  <details class="csi-accordion" id="rooms-via-filtered-view">
+    <summary>Rooms via Filtered View</summary>
+    <div class="csi-content">
+      <p>One of the primary ways to view interactive room details is through the 1.40 Room Information View, which consistently displays the same room details across the system.</p>
+      <h3 id="accessing-rooms-via-view-1-40">Accessing Rooms via View 1.40</h3>
+      <p>From the Landing Page:</p>
+      <ul>
+        <li>Navigate to the Home Page</li>
+        <li>Click on <strong> “1.40 Rooms” </strong> under the <strong> View </strong> header</li>
+      </ul>
+      <p>From the Left Sidebar:</p>
+      <ul>
+        <li>Select the <strong> Space Management </strong> icon</li>
+        <li>Expand the <strong> View </strong> section</li>
+        <li>Click on <strong> “1.40 Room” </strong></li>
+      </ul>
+      <div class="csi-image-group"><figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-0.png"><figcaption>Figure 1. Accessing the 1.40 Rooms view from the CSI homepage.</figcaption></figure><figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-1.png"><figcaption>Figure 2. Accessing the Room View through the Space Management sidebar.</figcaption></figure></div>
+      <p>Once you're in the 1.40 Room View, you can use filters to narrow down your search and locate a specific room or set of rooms based on a variety of attributes.</p>
+      <h3 id="filtering-options">Filtering Options</h3>
+      <p>1. <strong> Direct Filtering </strong> (Best for Known Rooms):</p>
+      <ul>
+        <li>Select Facility first to narrow the scope</li>
+        <li>Then filter directly by Room Number</li>
+      </ul>
+      <figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-2.png"><figcaption>Figure 3. Direct filtering by facility and room number.</figcaption></figure>
+      <p>2. <strong> Sequential Filtering </strong> (Step-by-Step Narrowing):</p>
+      <ul>
+        <li>Select a <strong> Facility → Floor → Room </strong></li>
+        <li>This method is ideal if you don’t know the exact room number</li>
+      </ul>
+      <figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-3.png"><figcaption>Figure 4. Sequential filtering by facility, floor, and room.</figcaption></figure>
+      <p>3. <strong> Field-Based Filtering </strong> (Flexible Criteria):</p>
+      <ul>
+        <li>You can filter any field available in the Room View, including: <ul>
+            <li>Primary Use – Subuse</li>
+            <li>Assigned Organization</li>
+            <li>Seating Capacity</li>
+            <li>Occupancy</li>
+            <li>Last Inventory Date</li>
+          </ul>
+        </li>
+      </ul>
+      <figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-4.png"><figcaption>Figure 5. Filtering rooms using available room data fields.</figcaption></figure>
+      <p>4. See the <a href="https://kb.wisc.edu/facilitiesdemo/165540"> Refining Views </a> Lesson for enhanced options.</p>
+      <h3 id="displaying-single-room-details">Displaying Single Room Details</h3>
+      <p>When a room is selected from the table above (Example: Room 129), its details appear below in four expandable tabs:</p>
+      <figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-5.png"><figcaption>Figure 6. Selected room details and expandable information tabs.</figcaption></figure>
+      <ul>
+        <li><strong> Top Details </strong> – Lists facility, floor, room, room name, square footage, and inventory details <ul>
+            <li>
+              <ul>
+                <li>Click the floor view button to open the floor plan</li>
+                <li>Click the room view button to open the floor plan with this room highlighted  </li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><strong> FICM Data </strong> – Lists the room’s primary use, subuse, assigned and associated organizations, and function.  </li>
+        <li><strong> Seating and Occupancy </strong> – Lists seat count &amp; type, occupancy count &amp; capacity, and room occupants</li>
+        <li><strong> PIs and Grants </strong> – Lists Principal Investigators (PI) assigned to rooms and research grants used in the room</li>
+      </ul>
+    </div>
+  </details>
+  <details class="csi-accordion" id="rooms-via-floor-plans">
+    <summary>Rooms via Floor Plans</summary>
+    <div class="csi-content">
+      <p>An alternative way to find room information is by starting with a floor plan. This method is especially helpful when identifying a room by its physical location within a facility.</p>
+      <h3 id="accessing-rooms-via-floor-plans">Accessing Rooms via Floor Plans</h3>
+      <p>Both options lead to Main, Proximate, and Outlying facility options.</p>
+      <ul>
+        <li>Facilities can only be in one of these three locations.</li>
+        <li>See the <a href="https://kb.wisc.edu/facilitiesdemo/165540"> Refining Views </a> lesson to help find the location of a specific facility</li>
+        <li>Only buildings and floors with floor plans will be available using this method.</li>
+      </ul>
+      <p>From the <strong> Landing Page </strong> :</p>
+      <ul>
+        <li>Navigate to the Home Page</li>
+        <li>Click on the appropriate location link under the <strong> Floor Plan Graphic Views </strong> header.</li>
+      </ul>
+      <p><strong> From </strong> the <strong> Left Sidebar: </strong></p>
+      <ul>
+        <li>Open the <strong> Space Management </strong> icon and expand the <strong> Sites </strong> section.</li>
+        <li>Click on the appropriate location within the <strong> Sites </strong> section.</li>
+      </ul>
+      <div class="csi-image-group"><figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-6.png"><figcaption>Figure 7. Accessing Floor Plan Graphic Views from the homepage.</figcaption></figure><figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-7.png"><figcaption>Figure 8. Accessing facility locations through the Sites section.</figcaption></figure></div>
+      <p>The floor plan screen is divided into four areas:</p>
+      <ul>
+        <li><strong> Floor plan area </strong> – Graphic floor plan display</li>
+        <li><strong> Building information area </strong> – Summary of building data</li>
+        <li><strong> Floor information area </strong> – Summary of floor data</li>
+        <li><strong> Room area </strong> – List of rooms on the floor</li>
+      </ul>
+      <p>Finding a room from a floor plan can be done in two ways:</p>
+      <ul>
+        <li><strong> From floor plan </strong> – Click directly into the room on the floor plan <ul>
+            <li>The Info View displays room information <strong>            </strong></li>
+          </ul>
+        </li>
+        <li><strong> From room listing </strong> – Click on room from room listing</li>
+        <li>The room is highlighted on the floor plan in the top panel</li>
+      </ul>
+      <p>See <a href="https://kb.wisc.edu/facilitiesdemo/165541"> Viewing a Floor Plan </a> for more information to help with floor plans.</p>
+      <figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-8.png"><figcaption>Figure 9. Locating a room using the interactive floor plan and room listing.</figcaption></figure>
+    </div>
+  </details>
+  <details class="csi-accordion" id="rooms-via-reports">
+    <summary>Rooms via Reports</summary>
+    <div class="csi-content">
+      <p>Using reports can be used to find multiple rooms or export room data.</p>
+      <h3 id="accessing-rooms-via-reports">Accessing Rooms via Reports</h3>
+      <p>From the <strong> Landing Page </strong> :</p>
+      <ul>
+        <li>Navigate to the Home Page</li>
+        <li>Click on the <strong> “1.40 Rooms” </strong> link under the <strong> Report </strong> header.</li>
+      </ul>
+      <h3 id="from-the-left-sidebar">From the Left Sidebar:</h3>
+      <ul>
+        <li>Open the <strong> Space Management </strong> icon and expand the <strong> Report </strong> section.</li>
+        <li>Click on <strong> “1.40 Basic Rooms List” </strong></li>
+      </ul>
+      
+      <div class="csi-image-group"><figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-9.png"><figcaption>Figure 10. Accessing the 1.40 Rooms report from the homepage.</figcaption></figure><figure class="csi-image"><img alt="CSI interface screenshot illustrating the preceding instructions" loading="lazy" src="/images/group262/165550/b64_20251126083900-10.png"><figcaption>Figure 11. Accessing the 1.40 Basic Rooms List through the sidebar.</figcaption></figure></div>
+      <ul>
+        <li>See <a href="https://kb.wisc.edu/facilitiesdemo/165549"> Customizing Reports </a> to continue to customize the report for desired rooms</li>
+        <li>NOTE: Additional reports are being developed. Lessons will be added when they are available.</li>
+      </ul>
+      
+    </div>
+  </details>
+</div>
