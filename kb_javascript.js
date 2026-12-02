@@ -1,12 +1,12 @@
 document.addEventListener("DOMContentLoaded", function () {
 
-        const siteBase =
+    const siteBase =
         /^\/facilitiesdemo\/internal(?:\/|$)/i.test(
             window.location.pathname
         )
         ? "/facilitiesdemo/internal/"
         : "/facilitiesdemo/";
-        
+
     /* =========================================
        DOCUMENT NAVIGATION — MOBILE ONLY
        ========================================= */
@@ -41,12 +41,12 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
     nav.innerHTML = `
-    <a href="/facilitiesdemo/" class="kb-doc-nav-link">
+    <a href="${siteBase}" class="kb-doc-nav-link">
         <span class="kb-nav-icon" aria-hidden="true">⌂</span>
         <span>Home</span>
     </a>
 
-    <a href="/facilitiesdemo/topics.php" class="kb-doc-nav-link">
+    <a href="${siteBase}topics.php" class="kb-doc-nav-link">
         <span class="kb-nav-icon" aria-hidden="true">☰</span>
         <span>Topics</span>
     </a>
@@ -71,7 +71,7 @@ document.addEventListener("DOMContentLoaded", function () {
             window.history.back();
         } else {
             /* Safe fallback */
-            window.location.href = "/facilitiesdemo/";
+            window.location.href = siteBase;
         }
 
     });
@@ -180,6 +180,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
 document.addEventListener("DOMContentLoaded", function () {
 
+    const siteBase =
+        /^\/facilitiesdemo\/internal(?:\/|$)/i.test(
+            window.location.pathname
+        )
+        ? "/facilitiesdemo/internal/"
+        : "/facilitiesdemo/";
+
     /* =========================================
        MOBILE SITE NAVIGATION
        Home | Topics | Back
@@ -214,12 +221,12 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
     nav.innerHTML = `
-        <a href="/facilitiesdemo/" class="kb-doc-nav-link">
+        <a href="${siteBase}" class="kb-doc-nav-link">
             <span class="kb-nav-icon" aria-hidden="true">⌂</span>
             <span>Home</span>
         </a>
 
-        <a href="/facilitiesdemo/topics.php" class="kb-doc-nav-link">
+        <a href="${siteBase}topics.php" class="kb-doc-nav-link">
             <span class="kb-nav-icon" aria-hidden="true">☰</span>
             <span>Topics</span>
         </a>
@@ -247,7 +254,7 @@ document.addEventListener("DOMContentLoaded", function () {
             if (document.referrer) {
                 window.history.back();
             } else {
-                window.location.href = "/facilitiesdemo/";
+                window.location.href = siteBase;
             }
 
         });
